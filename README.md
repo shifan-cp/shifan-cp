@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Shifan CP 👋
+# Hi, I'm Shifan C P 👋
 
 ### B.Tech Computer Science Student | Problem Solver | Aspiring Technologist
 
