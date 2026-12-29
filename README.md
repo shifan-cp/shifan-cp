@@ -1,26 +1,25 @@
 # Hi, I'm Shifan C P 👋
 
-I'm a B.Tech Computer Science student. I build web apps and study how compilers work by implementing them piece by piece in C.
+I'm a B.Tech Computer Science student. I build web apps for sharing files and photos, and I've worked with teams on healthcare and emergency response tools.
 
-## [Little Moments](https://github.com/shifan-cp/personal-drive-gallery)
+## Personal projects
 
-When everyone in the family takes photos and videos of a baby's first birthday, the memories end up scattered across phones.
+### [Relay](https://github.com/shifan-cp/relay-gdrive-sync)
 
-Little Moments brings them together in a private timeline. Invited family members can upload videos while they browse and save favorites offline. The originals stay in the family's Google Drive.
+I built Relay to send files between my laptop and phone without needing both devices online at once. Google Drive holds the files until the receiving device is ready. Relay supports transfers of up to 15 GiB per file.
 
-[See the gallery in action](https://github.com/shifan-cp/personal-drive-gallery#screenshots) · [Explore the code](https://github.com/shifan-cp/personal-drive-gallery)
+### [Drive Gallery · Little Moments](https://github.com/shifan-cp/personal-drive-gallery)
 
-## More of my work
+I built a private family album that brings photos and videos from Google Drive into one timeline. Invited family members can add their own moments and save favorites for offline viewing.
 
-- **[LifeConnect](https://github.com/shifan-cp/LIFECONNECT)** · I contributed to the Python backend of a team project that helps people find blood donors by blood type and location and report accidents.
-- **[Compiler Lab](https://github.com/shifan-cp/compiler-lab)** · I wrote C programs for lexical analysis, parsing, and constant propagation. The lab also includes my implementations of recursive descent and shift-reduce parsers.
+## Team projects
 
-## Tools I use
+### [WellNest](https://github.com/shifan-cp/WellNest)
 
-| Area | Technologies |
-| --- | --- |
-| Web development | JavaScript, React, HTML, CSS |
-| Storage and infrastructure | Google Drive API, Cloudflare Workers, D1 |
-| Programming and algorithms | C, Python, Java |
+Our team built an electronic health record system that lets patients decide who can access their records. WellNest stores medical files off-chain and uses Hyperledger Fabric to verify their integrity.
 
-I'm open to internships and collaborations. [Connect with me on LinkedIn](https://www.linkedin.com/in/shifan-cp/) or [browse my repositories](https://github.com/shifan-cp?tab=repositories).
+### [LifeConnect](https://github.com/shifan-cp/LIFECONNECT)
+
+I contributed to the Python backend of our emergency response app. People can search for blood donors by blood type and location, request donations, and report accidents with location details.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/shifan-cp/)
