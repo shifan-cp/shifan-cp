@@ -23,11 +23,3 @@ Our team built an electronic health record system that lets patients choose who 
 ### [LifeConnect](https://github.com/shifan-cp/LIFECONNECT)
 
 I worked on the Python Flask backend for our emergency response app. People can find nearby donors by blood type, request blood donations, and share an accident location with emergency contacts.
-
-The [React and Firebase project](https://github.com/shifan-cp/life_connect) also includes a Gemini chatbot for questions about blood requests and accident reporting.
-
-## Coursework and smaller projects
-
-- [Compiler Lab](https://github.com/shifan-cp/compiler-lab) — C and Lex programs covering lexical analysis, finite automata, parsing, and constant propagation.
-- [Semester 5 CSE Lab](https://github.com/shifan-cp/s5-cse-lab) — KTU lab programs in database management, system software, and microprocessors.
-- [Login Page](https://github.com/shifan-cp/loginpage) — A login interface built with HTML, CSS, and JavaScript. [View the demo](https://loginpage-seven-ruby.vercel.app/)
