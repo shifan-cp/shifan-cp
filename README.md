@@ -1,67 +1,26 @@
-<div align="center">
-
 # Hi, I'm Shifan C P 👋
 
-### B.Tech Computer Science Student | Problem Solver | Aspiring Technologist
+I'm a B.Tech Computer Science student. I build web apps and study how compilers work by implementing them piece by piece in C.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shifan-cp/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shifan-cp)
+## [Little Moments](https://github.com/shifan-cp/personal-drive-gallery)
 
-</div>
+When everyone in the family takes photos and videos of a baby's first birthday, the memories end up scattered across phones.
 
-## About Me
+Little Moments brings them together in a private timeline. Invited family members can upload videos while they browse and save favorites offline. The originals stay in the family's Google Drive.
 
-I am a B.Tech Computer Science student building a strong foundation in programming, data structures, and algorithms. I enjoy turning ideas into practical projects and continuously improving how I solve problems.
+[See the gallery in action](https://github.com/shifan-cp/personal-drive-gallery#screenshots) · [Explore the code](https://github.com/shifan-cp/personal-drive-gallery)
 
-- 🔭 Working on and adding more projects to GitHub
-- 🧠 Completed DSA in Python and C
-- 🌱 Exploring software development and problem solving
-- 💻 Interested in learning technologies that solve real-world problems
-- 🤝 Open to internships, collaborations, and learning opportunities
+## More of my work
 
-## Tech Stack
+- **[LifeConnect](https://github.com/shifan-cp/LIFECONNECT)** · I contributed to the Python backend of a team project that helps people find blood donors by blood type and location and report accidents.
+- **[Compiler Lab](https://github.com/shifan-cp/compiler-lab)** · I wrote C programs for lexical analysis, parsing, and constant propagation. The lab also includes my implementations of recursive descent and shift-reduce parsers.
 
-<div align="center">
+## Tools I use
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+| Area | Technologies |
+| --- | --- |
+| Web development | JavaScript, React, HTML, CSS |
+| Storage and infrastructure | Google Drive API, Cloudflare Workers, D1 |
+| Programming and algorithms | C, Python, Java |
 
-</div>
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shifan-cp&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shifan-cp&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
-## Projects
-
-I have built and uploaded several projects to GitHub. You can explore my complete work here:
-
-<div align="center">
-
-[![Explore My Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shifan-cp?tab=repositories)
-
-</div>
-
-## Let's Connect
-
-I am always interested in connecting with fellow developers and learning from new opportunities.
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shifan-cp/)
-
-</div>
-
-<div align="center">
-
-### Thanks for visiting my profile!
-
-</div>
+I'm open to internships and collaborations. [Connect with me on LinkedIn](https://www.linkedin.com/in/shifan-cp/) or [browse my repositories](https://github.com/shifan-cp?tab=repositories).
